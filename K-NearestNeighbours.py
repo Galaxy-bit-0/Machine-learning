@@ -28,5 +28,5 @@ def predict(X_train, y_train, X_test, k):
     return np.array(predictions)
 
 preds = predict(X_train, y_train, X_test, 3)
-print(preds[:5])
+print(preds[:23])
 print(y_test[:5])
